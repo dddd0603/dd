@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于本站 | 青岛 · 山海之间</title>
+  <meta name="description" content="关于本站：作品介绍、作者名片、设计说明与留言板。">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== 顶部导航 ==================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="主导航">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">QD</span>
+        青岛 · 山海之间
+        <small>QINGDAO</small>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="scenery.html">城市风景</a></li>
+        <li><a href="guide.html">旅行攻略</a></li>
+        <li><a href="about.html" class="active">关于本站</a></li>
+      </ul>
+      <span class="nav-tip">红瓦绿树 · 碧海蓝天</span>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==================== 页面头图 ==================== -->
+    <section class="page-hero">
+      <img src="images/hero.jpg" alt="青岛海滨风光">
+      <div class="container">
+        <p class="crumb"><a href="index.html">首页</a> / 关于本站</p>
+        <h1>关于本站</h1>
+        <p>一个为网页设计期末作业而做的城市旅行小站，也是一次从零开始的排版练习。</p>
+      </div>
+    </section>
+
+    <!-- ==================== 关于本站 + 作者名片 ==================== -->
+    <section class="section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <p class="eyebrow eyebrow--dark">ABOUT THIS SITE</p>
+          <h2 class="section-title">把一座城市，<br>做成一页网页</h2>
+          <p>这是我在《网页设计与制作》课程中完成的期末作品，主题选择了青岛。整站使用 <strong>HTML5 + CSS3</strong> 手写完成，没有使用任何前端框架，也没有一行 JavaScript。</p>
+          <p>全站共 4 个页面，共用一份样式表。图片放在 <strong>images</strong> 文件夹里，文字都是普通的 HTML 标签——想换一张图、改一段话，直接打开对应的文件修改即可。</p>
+          <div class="tag-row">
+            <span>4 个页面</span>
+            <span>1 份样式表</span>
+            <span>8 张原创配图</span>
+            <span>0 行 JavaScript</span>
+          </div>
+        </div>
+
+        <!-- 作者名片：把下面的名字、简介换成你自己的 -->
+        <aside class="profile-card">
+          <div class="avatar">青</div>
+          <h3>小岛同学</h3>
+          <p class="role">网页设计 · 期末作业</p>
+          <p>喜欢旅行、摄影和一切好看的东西，理想是做出让人看了就想出发的网页。</p>
+          <div class="profile-meta">
+            <div><strong>4</strong><span>页面数量</span></div>
+            <div><strong>8</strong><span>图片数量</span></div>
+            <div><strong>0</strong><span>前端框架</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 设计说明 ==================== -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--dark">DESIGN NOTES</p>
+            <h2 class="section-title">作品设计说明</h2>
+          </div>
+          <p class="section-desc">答辩时可以直接照着讲：用了什么、怎么实现的、哪里最容易改。</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="num">01</span>
+            <h3>语义化 HTML</h3>
+            <p>使用 header、nav、main、section、article、footer 等语义标签，结构清晰，便于阅读和维护。</p>
+          </article>
+          <article class="feature-card">
+            <span class="num">02</span>
+            <h3>Flex + Grid 布局</h3>
+            <p>导航与卡片内部用 Flex 排列，图片墙、时间线和页面分栏用 Grid 实现，整齐又灵活。</p>
+          </article>
+          <article class="feature-card">
+            <span class="num">03</span>
+            <h3>响应式适配</h3>
+            <p>通过两段媒体查询适配平板和手机，屏幕变窄时导航自动换行、卡片自动变成单列。</p>
+          </article>
+          <article class="feature-card">
+            <span class="num">04</span>
+            <h3>零依赖</h3>
+            <p>不引入任何框架、字体和外部脚本，双击 index.html 就能在浏览器里完整打开。</p>
+          </article>
+        </div>
+
+        <!-- 文件结构：用 <pre> 保留空格和换行 -->
+        <pre class="tree-card"><b>qingdao-travel/</b>
+├── index.html      首页：大图 + 城市简介 + 精选景点 + 行程速览
+├── scenery.html    城市风景：6 个景点卡片 + 青岛十二时辰
+├── guide.html      旅行攻略：三日路线 + 美食 + 实用信息 + 预算
+├── about.html      关于本站：作者名片 + 设计说明 + 留言板 + FAQ
+├── css/
+│   └── style.css   全站唯一样式表，按模块注释，改颜色看最上面的 :root
+└── images/         8 张配图，全部可直接替换成自己的照片</pre>
+      </div>
+    </section>
+
+    <!-- ==================== 留言板 ==================== -->
+    <section class="section">
+      <div class="container form-layout">
+        <div>
+          <p class="eyebrow eyebrow--dark">LEAVE A MESSAGE</p>
+          <h2 class="section-title">给本站留句话</h2>
+          <p class="section-desc" style="margin-top: 18px;">对版面、配色或者内容有任何想法，都可以写下来。留言板本身也是页面的一部分，欢迎把它改成你喜欢的样子。</p>
+          <div class="tag-row">
+            <span>课程：网页设计与制作</span>
+            <span>类型：静态网页设计</span>
+          </div>
+        </div>
+
+        <!-- 静态表单：没有后台，提交后不会保存数据 -->
+        <form class="form-box" action="#" method="post">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">你的称呼</label>
+              <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+            </div>
+            <div class="field">
+              <label for="email">邮箱（选填）</label>
+              <input id="email" name="email" type="email" placeholder="name@example.com">
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">想说的话</label>
+            <textarea id="message" name="message" placeholder="写下你对本站的建议或想看的旅行目的地……" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交留言</button>
+          <p class="form-note">提示：本表单为静态页面演示，不会真正发送或保存数据。</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== 常见问题 ==================== -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--dark">FAQ</p>
+            <h2 class="section-title">常见问题</h2>
+          </div>
+          <p class="section-desc">动手修改之前，先看看这几个问题，能省不少事。</p>
+        </div>
+
+        <div class="faq-wrap">
+          <details class="faq-item" open>
+            <summary>图片可以换成自己的照片吗？</summary>
+            <p>可以。把图片放进 images 文件夹，再把对应 HTML 里的 src="images/xxx.jpg" 改成新文件名即可，文件名建议使用英文或数字。</p>
+          </details>
+          <details class="faq-item">
+            <summary>想换主题色，要一处一处改吗？</summary>
+            <p>不用。打开 css/style.css，最上面的 :root 里集中定义了全站颜色变量，修改 --accent、--blue-900 等变量的值，整站会一起换色。</p>
+          </details>
+          <details class="faq-item">
+            <summary>在手机上打开会排版错乱吗？</summary>
+            <p>不会。样式表里写了两段媒体查询，分别适配平板（980px 以下）和手机（640px 以下），导航、卡片和表单会自动调整成单列。</p>
+          </details>
+          <details class="faq-item">
+            <summary>为什么没有使用 JavaScript？</summary>
+            <p>这是纯 HTML + CSS 的课程作业。导航下划线、卡片悬停、折叠问答等效果都用 CSS 和 HTML 原生标签实现，代码更简单，也更容易看懂和修改。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark">QD</span>
+            青岛 · 山海之间
+          </a>
+          <p>一个以青岛城市旅行为主题的静态网页设计作品，用 HTML + CSS 记录这座海滨城市的山海与烟火。</p>
+        </div>
+        <div>
+          <h3 class="footer-title">页面导航</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="scenery.html">城市风景</a></li>
+            <li><a href="guide.html">旅行攻略</a></li>
+            <li><a href="about.html">关于本站</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">作品信息</h3>
+          <ul class="footer-list">
+            <li>课程：网页设计与制作 · 期末作业</li>
+            <li>技术：HTML5 + CSS3（无框架）</li>
+            <li>作者：小岛同学（可替换）</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 青岛 · 山海之间 | 仅用于课程学习与展示</span>
+        <span>Designed &amp; Coded with HTML + CSS</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
